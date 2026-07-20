@@ -1,4 +1,4 @@
-package org.example;
+package org.example.String1;
 
 public class makeTags {
 
